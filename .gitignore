@@ -1,0 +1,17 @@
+node_modules
+.env*
+!.env.example
+.installation-statut
+.installation-tmp
+.next
+dist
+.vercel
+supabase/.temp
+playwright-report
+test-results
+coverage
+*.pem
+.DS_Store
+Thumbs.db
+.idea
+.vscode

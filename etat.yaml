@@ -1,0 +1,16 @@
+projet: crm-fleuriste
+mode: complet
+feature: null
+etape: brief
+mise_en_place_faite: false
+installation: en-cours
+brief_valide: false
+maquette_validee: false
+maquette_version: 0
+comportements_valides: false
+decoupage_valide: false
+tranches_total: 0
+tranches_faites: 0
+tranche_en_cours: null
+securite_validee: false
+deploye: false
