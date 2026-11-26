@@ -1,10 +1,10 @@
 projet: crm-fleuriste
 mode: complet
 feature: null
-etape: brief
+etape: maquette
 mise_en_place_faite: false
 installation: terminee
-brief_valide: false
+brief_valide: true
 maquette_validee: false
 maquette_version: 0
 comportements_valides: false
